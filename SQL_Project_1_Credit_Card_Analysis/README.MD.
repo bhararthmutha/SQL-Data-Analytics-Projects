@@ -1,0 +1,17 @@
+# Indian Credit Card Transactions Analysis
+
+### SQL Data Analytics Project | MySQL
+
+An exploratory SQL analytics project focused on analysing Indian credit card transaction data to understand customer spending behaviour, transaction patterns, city-wise performance and card usage trends.
+
+**Project Components:**
+- Original transaction dataset
+- SQL script containing 15 analytical queries
+- CSV files containing query outputs
+- Project documentation
+
+**Tools Used:** MySQL, MySQL Workbench, Microsoft Excel and GitHub.
+
+**Key SQL Concepts:** Aggregate Functions, GROUP BY, ORDER BY, WHERE, CASE statements, Subqueries and JOINs.
+
+**Objective:** To transform raw transaction data into meaningful insights that support the understanding of customer behaviour and transaction trends.
