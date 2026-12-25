@@ -1,0 +1,109 @@
+state_name,constituency_name,candidate_name,total_votes,candidate_rank
+"Andaman & Nicobar Islands","Andaman & Nicobar Islands","BISHNU PADA RAY",102436,1
+"Andaman & Nicobar Islands","Andaman & Nicobar Islands","KULDEEP RAI SHARMA",78040,2
+"Andaman & Nicobar Islands","Andaman & Nicobar Islands","MANOJ PAUL",8254,3
+"Andhra Pradesh",Visakhapatnam,"SRIBHARAT MATHUKUMILI",907467,1
+"Andhra Pradesh",Guntur,"DR CHANDRA SEKHAR PEMMASANI",864948,2
+"Andhra Pradesh",Narsaraopet,"LAVU SRIKRISHNA DEVARAYALU",807996,3
+"Arunachal Pradesh","Arunachal West","KIREN RIJIJU",205417,1
+"Arunachal Pradesh","Arunachal East","TAPIR GAO",145581,2
+"Arunachal Pradesh","Arunachal East","BOSIRAM SIRAM",115160,3
+Assam,Dhubri,"RAKIBUL HUSSAIN",1471885,1
+Assam,Kaziranga,"KAMAKHYA PRASAD TASA",897043,2
+Assam,Guwahati,"BIJULI KALITA MEDHI",894887,3
+Bihar,Begusarai,"GIRIRAJ SINGH",649331,1
+Bihar,Madhepura,"DINESH CHANDRA YADAV",640649,2
+Bihar,Muzaffarpur,"RAJ BHUSHAN CHOUDHARY",619749,3
+Chandigarh,Chandigarh,"MANISH TEWARI",216657,1
+Chandigarh,Chandigarh,"SANJAY TANDON",214153,2
+Chandigarh,Chandigarh,"RITU SINGH",6708,3
+Chhattisgarh,RAIPUR,"BRIJMOHAN AGRAWAL",1050351,1
+Chhattisgarh,DURG,"VIJAY BAGHEL",956497,2
+Chhattisgarh,RAIGARH,"RADHESHYAM RATHIYA",808275,3
+"Dadra & Nagar Haveli and Daman & Diu","Dadar & Nagar Haveli","DELKAR KALABEN MOHANBHAI",121074,1
+"Dadra & Nagar Haveli and Daman & Diu","Dadar & Nagar Haveli","AJIT RAMJIBHAI MAHALA",63490,2
+"Dadra & Nagar Haveli and Daman & Diu","Daman & Diu","PATEL UMESHBHAI BABUBHAI",42523,3
+Goa,"North Goa","SHRIPAD YESSO NAIK",257786,1
+Goa,"South Goa","CAPTAIN VIRIATO FERNANDES",217836,2
+Goa,"South Goa","PALLAVI SHRINIVAS DEMPO",204301,3
+Gujarat,Navsari,"C R PATIL",1031065,1
+Gujarat,Gandhinagar,"AMIT SHAH",1010972,2
+Gujarat,Vadodara,"DR. HEMANG JOSHI",873189,3
+Haryana,GURGAON,"RAO INDERJIT SINGH",808336,1
+Haryana,FARIDABAD,"KRISHAN PAL",788569,2
+Haryana,ROHTAK,"DEEPENDER SINGH HOODA",783578,3
+"Himachal Pradesh",KANGRA,"DR RAJEEV BHARDWAJ",632793,1
+"Himachal Pradesh",HAMIRPUR,"ANURAG SINGH THAKUR",607068,2
+"Himachal Pradesh",MANDI,"KANGNA RANAUT",537022,3
+"Jammu and Kashmir",JAMMU,"JUGAL KISHORE",687588,1
+"Jammu and Kashmir",UDHAMPUR,"DR JITENDRA SINGH",571076,2
+"Jammu and Kashmir",JAMMU,"RAMAN BHALLA",552090,3
+Jharkhand,Kodarma,"ANNPURNA DEVI",791657,1
+Jharkhand,Dhanbad,"DULU MAHATO",789172,2
+Jharkhand,Palamu,"VISHNU DAYAL RAM",770362,3
+Karnataka,"Bangalore Rural","DR C N MANJUNATH",1079002,1
+Karnataka,"Bangalore North","SHOBHA KARANDLAJE",986049,2
+Karnataka,Mandya,"H.D. KUMARASWAMY",851881,3
+Kerala,Wayanad,"RAHUL GANDHI",647445,1
+Kerala,Malappuram,"E.T. MOHAMMED BASHEER",644006,2
+Kerala,Ponnani,"DR. M.P ABDUSSAMAD SAMADANI",562516,3
+Ladakh,Ladakh,"MOHMAD HANEEFA",65259,1
+Ladakh,Ladakh,"TSERING NAMGYAL",37397,2
+Ladakh,Ladakh,"TASHI GYALSON",31956,3
+Lakshadweep,Lakshadweep,"MUHAMMED HAMDULLAH SAYEED",25726,1
+Lakshadweep,Lakshadweep,"MOHAMMED FAIZAL PP",23079,2
+Lakshadweep,Lakshadweep,"YOUSUF TP",201,3
+"Madhya Pradesh",INDORE,"SHANKAR LALWANI",1226751,1
+"Madhya Pradesh",VIDISHA,"SHIVRAJ SINGH CHOUHAN",1116460,2
+"Madhya Pradesh",BHOPAL,"ALOK SHARMA",981109,3
+Maharashtra,Kolhapur,"CHHATRAPATI SHAHU SHAHAJI",754522,1
+Maharashtra,Osmanabad,"OMPRAKASH BHUPALSINH ALIAS PAVAN RAJENIMBALKAR",748752,2
+Maharashtra,Nandurbar,"ADV GOWAAL KAGADA PADAVI",745998,3
+Manipur,"Outer Manipur","ALFRED KANNGAM S ARTHUR",384954,1
+Manipur,"Inner Manipur","ANGOMCHA BIMOL AKOIJAM",374017,2
+Manipur,"Outer Manipur","KACHUI TIMOTHY ZIMIK",299536,3
+Meghalaya,Shillong,"DR. RICKY ANDREW J. SYNGKON",571078,1
+Meghalaya,Tura,"SALENG A SANGMA",383919,2
+Meghalaya,Tura,"AGATHA K SANGMA",228678,3
+Mizoram,MIZORAM,"RICHARD VANLALHMANGAIHA",208552,1
+Mizoram,MIZORAM,"K VANLALVENA",140264,2
+Mizoram,MIZORAM,LALBIAKZAMA,98595,3
+Nagaland,Nagaland,"S SUPONGMEREN JAMIR",401951,1
+Nagaland,Nagaland,"DR CHUMBEN MURRY",350967,2
+Nagaland,Nagaland,"HAYITHUNG TUNGOE LOTHA",6232,3
+"NCT OF Delhi","North-West Delhi","YOGENDER CHANDOLIYA",866483,1
+"NCT OF Delhi","West Delhi","KAMALJEET SEHRAWAT",842658,2
+"NCT OF Delhi","North-East Delhi","MANOJ TIWARI",824451,3
+Odisha,Bargarh,"PRADEEP PUROHIT",716359,1
+Odisha,Puri,"SAMBIT PATRA",629330,2
+Odisha,Bolangir,"SANGEETA KUMARI SINGH DEO",617744,3
+Puducherry,PUDUCHERRY,"VE. VAITHILINGAM",426005,1
+Puducherry,PUDUCHERRY,"A. NAMASSIVAYAM",289489,2
+Puducherry,PUDUCHERRY,"DR. R. MENAGA",39603,3
+Punjab,"Khadoor Sahib","AMRITPAL SINGH",404430,1
+Punjab,Jalandhar,"CHARANJIT SINGH CHANNI",390053,2
+Punjab,Bathinda,"HARSIMRAT KAUR BADAL",376558,3
+Rajasthan,CHITTORGARH,"CHANDRA PRAKASH JOSHI",888202,1
+Rajasthan,JAIPUR,"MANJU SHARMA",886850,2
+Rajasthan,JHALAWAR-BARAN,"DUSHYANT SINGH",865376,3
+Sikkim,Sikkim,"INDRA HANG SUBBA",164396,1
+Sikkim,Sikkim,"BHARAT BASNETT",83566,2
+Sikkim,Sikkim,"PREM DAS RAI",77171,3
+"Tamil Nadu",TIRUVALLUR,"Sasikanth Senthil",796956,1
+"Tamil Nadu",SRIPERUMBUDUR,"T R BAALU",758611,2
+"Tamil Nadu",DINDIGUL,"SACHITHANANTHAM R",670149,3
+Telangana,Malkajgiri,"EATALA RAJENDER",991042,1
+Telangana,Chevella,"KONDA VISHWESHWAR REDDY",809882,2
+Telangana,Nalgonda,"KUNDURU RAGHUVEER",784337,3
+Tripura,"Tripura West","BIPLAB KUMAR DEB",881341,1
+Tripura,"Tripura East","KRITI DEVI DEBBARMAN",777447,2
+Tripura,"Tripura East","RAJENDRA REANG",290628,3
+"Uttar Pradesh","Gautam Buddha Nagar","DR. MAHESH SHARMA",857829,1
+"Uttar Pradesh",Ghaziabad,"ATUL GARG",854170,2
+"Uttar Pradesh",Barabanki,"TANUJ PUNIA",719927,3
+Uttarakhand,"Nainital-Udhamsingh Nagar","AJAY BHATT",772671,1
+Uttarakhand,Haridwar,"TRIVENDRA SINGH RAWAT",653808,2
+Uttarakhand,Haridwar,"VIRENDRA RAWAT",489752,3
+"West Bengal","Diamond harbour","ABHISHEK BANERJEE",1048230,1
+"West Bengal",Jaynagar,"PRATIMA MONDAL",894312,2
+"West Bengal",Bolpur,"ASIT KUMAR MAL",855633,3

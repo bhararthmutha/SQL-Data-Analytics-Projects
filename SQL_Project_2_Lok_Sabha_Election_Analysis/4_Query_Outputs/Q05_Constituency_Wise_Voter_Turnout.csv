@@ -1,0 +1,543 @@
+state_name,constituency_name,total_electors,constituency_total_votes_polled,voter_turnout_percentage
+Assam,Dhubri,2663987,2458780,92.30
+"Andhra Pradesh",Ongole,1614525,1425958,88.32
+"Andhra Pradesh",Chittoor,1643593,1425910,86.76
+"Andhra Pradesh",Narsaraopet,1736162,1504877,86.68
+"Andhra Pradesh",Bapatla,1511177,1308243,86.57
+"Arunachal Pradesh","Arunachal East",378357,326063,86.18
+"West Bengal",Bishnupur,1758481,1514635,86.13
+"Andhra Pradesh",Hindupur,1658529,1424863,85.91
+"Andhra Pradesh",Machilipatnam,1540045,1315489,85.42
+Assam,Barpeta,1979051,1690051,85.40
+"West Bengal",Kanthi,1797658,1532295,85.24
+"West Bengal",Tamluk,1853363,1578527,85.17
+Assam,Nagaon,1821023,1550628,85.15
+Lakshadweep,Lakshadweep,57953,49247,84.98
+"Andhra Pradesh",Amalapuram,1532229,1301934,84.97
+"Andhra Pradesh",Eluru,1638116,1387990,84.73
+"West Bengal",Basirhat,1805874,1526081,84.51
+Assam,Kokrajhar,1494404,1254499,83.95
+"West Bengal",Jalpaiguri,1889840,1585888,83.92
+"West Bengal",Jhargram,1782435,1493701,83.80
+"Andhra Pradesh",Narsapuram,1473811,1232553,83.63
+Sikkim,Sikkim,466643,388507,83.26
+"West Bengal","Bardhaman Purba",1803240,1498938,83.12
+"West Bengal",Bolpur,1842192,1529897,83.05
+"Andhra Pradesh",Anakapalle,1601365,1328726,82.97
+"West Bengal",Arambag,1885001,1561188,82.82
+Odisha,Nabarangpur,1514610,1250175,82.54
+Tripura,"Tripura West",1469453,1212774,82.53
+"West Bengal",Ghatal,1942313,1602280,82.49
+"West Bengal",Coochbehar,1970743,1624634,82.44
+"West Bengal",Mathurapur,1818113,1497681,82.38
+Assam,Darrang-Udalguri,2214516,1820644,82.21
+"Andhra Pradesh",Vizianagaram,1590994,1307632,82.19
+"West Bengal",Birbhum,1859447,1528210,82.19
+"West Bengal",Ranaghat,1877599,1542292,82.14
+Karnataka,Mandya,1780149,1460563,82.05
+"West Bengal",Medinipur,1813205,1485949,81.95
+"Andhra Pradesh",Rajahmundry,1623852,1329162,81.85
+"Andhra Pradesh",Nandyal,1724191,1410776,81.82
+"Tamil Nadu",DHARMAPURI,1526799,1249271,81.82
+Meghalaya,Tura,827559,676470,81.74
+"Andhra Pradesh",Ananthapur,1769264,1445498,81.70
+"West Bengal",Hooghly,1860103,1518072,81.61
+"West Bengal",Murshidabad,1890589,1541754,81.55
+"Andhra Pradesh",Kakinada,1634921,1331386,81.43
+"West Bengal","Diamond harbour",1881552,1531287,81.38
+"West Bengal",Bankura,1785138,1450168,81.24
+Assam,Karimganj,1414520,1147607,81.13
+"West Bengal",Bangaon,1841292,1493680,81.12
+"West Bengal",Bardhaman-Durgapur,1853336,1502830,81.09
+Tripura,"Tripura East",1401443,1136053,81.06
+"West Bengal",Krishnanagar,1762599,1426981,80.96
+"Andhra Pradesh",Kadapa,1641349,1327619,80.89
+Assam,Jorhat,1732944,1396283,80.57
+Manipur,"Inner Manipur",1001115,806037,80.51
+"Andhra Pradesh",Nellore,1712840,1378697,80.49
+"Andhra Pradesh",Vijayawada,1704469,1371102,80.44
+"West Bengal",Barasat,1907604,1534562,80.44
+"West Bengal",Jaynagar,1845363,1484056,80.42
+Odisha,Bargarh,1633893,1312526,80.33
+"Andhra Pradesh",Rajampet,1667385,1337920,80.24
+"Andhra Pradesh",Thirupathi,1730318,1387466,80.19
+"Andhra Pradesh",Guntur,1793324,1437528,80.16
+"West Bengal",Uluberia,1742388,1394157,80.01
+Chhattisgarh,SURGUJA,1820880,1456077,79.97
+Odisha,Sambalpur,1501538,1200815,79.97
+"West Bengal",Alipurduars,1778463,1422285,79.97
+"Madhya Pradesh",CHHINDWARA,1634721,1306561,79.93
+"Tamil Nadu",KALLAKURICHI,1569097,1251018,79.73
+Assam,Kaziranga,2053805,1635636,79.64
+Assam,Silchar,1374559,1090948,79.37
+"West Bengal",Balurghat,1563941,1240016,79.29
+Kerala,Vadakara,1424792,1129256,79.26
+Puducherry,PUDUCHERRY,1024024,811432,79.24
+"Tamil Nadu",KARUR,1430499,1133069,79.21
+Odisha,Keonjhar,1589941,1258771,79.17
+"Tamil Nadu",NAMAKKAL,1452952,1147497,78.98
+Chhattisgarh,RAIGARH,1840847,1453542,78.96
+Karnataka,Chikkodi,1770523,1395325,78.81
+"Tamil Nadu",SALEM,1659269,1307379,78.79
+Assam,Sonitpur,1638992,1290556,78.74
+Goa,"North Goa",580710,457222,78.73
+"West Bengal",Purulia,1825625,1436016,78.66
+Odisha,Kalahandi,1702038,1338480,78.64
+Karnataka,Shimoga,1753615,1378579,78.61
+Assam,Guwahati,2039765,1602455,78.56
+Karnataka,Kolar,1728198,1356814,78.51
+Karnataka,Tumkur,1661834,1304308,78.49
+Odisha,Dhenkanal,1533702,1202003,78.37
+Kerala,Kannur,1363080,1066171,78.22
+"Tamil Nadu",PERAMBALUR,1447197,1130376,78.11
+Karnataka,Hassan,1738818,1357375,78.06
+Karnataka,"Dakshina Kannada",1818127,1418468,78.02
+Odisha,Koraput,1481642,1155221,77.97
+Odisha,Bolangir,1803544,1404453,77.87
+Karnataka,Haveri,1794394,1397131,77.86
+"Andhra Pradesh",Kurnoolu,1724191,1339542,77.69
+Karnataka,"Udupi Chikmagalur",1585721,1231062,77.63
+"West Bengal",Baharampur,1789424,1387690,77.55
+Telangana,Bhongir,1809241,1401721,77.48
+Chhattisgarh,RAJNANDGAON,1869229,1447888,77.46
+"Arunachal Pradesh","Arunachal West",520085,402330,77.36
+Karnataka,Davanagere,1709809,1321228,77.27
+Karnataka,Chikkballapur,1981767,1531043,77.26
+"West Bengal",Jadavpur,2034251,1569002,77.13
+"Tamil Nadu",VILUPPURAM,1503959,1159452,77.09
+Odisha,Balasore,1610043,1240999,77.08
+Karnataka,Chamarajanagar,1778667,1370336,77.04
+"Tamil Nadu",CHIDAMBARAM,1520970,1170701,76.97
+Assam,Dibrugarh,1661998,1278464,76.92
+"West Bengal","Maldaha Dakshin",1784407,1371914,76.88
+Assam,Lakhimpur,1580500,1214239,76.83
+Karnataka,"Uttara Kannada",1645721,1263871,76.80
+Kerala,Kasaragod,1455530,1117221,76.76
+Telangana,Khammam,1631952,1252286,76.74
+"West Bengal",Sreerampur,1928256,1477130,76.60
+Rajasthan,BARMER,2208630,1689138,76.48
+"West Bengal",Raiganj,1791574,1369355,76.43
+Chhattisgarh,KANKER,1659374,1267551,76.39
+Kerala,Kozhikode,1432508,1092977,76.30
+"Madhya Pradesh",RAJGARH,1876672,1431588,76.28
+Assam,Diphu,902050,687376,76.20
+Odisha,Mayurbhanj,1546274,1178141,76.19
+"Madhya Pradesh",KHARGONE,2046409,1559003,76.18
+Manipur,"Outer Manipur",1050242,799732,76.15
+"West Bengal","Maldaha Uttar",1864285,1419041,76.12
+"Tamil Nadu",ARANI,1499659,1140690,76.06
+Kerala,Alappuzha,1406689,1068949,75.99
+Telangana,Medak,1828717,1387211,75.86
+Odisha,Jagatsinghpur,1703489,1291326,75.80
+"West Bengal",Jangipur,1807556,1369909,75.79
+Chhattisgarh,KORBA,1620051,1226934,75.73
+"Madhya Pradesh",DEWAS,1943559,1469943,75.63
+Odisha,Puri,1589698,1201434,75.58
+"West Bengal",Barrackpur,1512101,1142509,75.56
+"Madhya Pradesh",MANDSOUR,1900808,1434874,75.49
+"Andhra Pradesh",Srikakulam,1646686,1241169,75.37
+Telangana,Zahirabad,1642425,1236677,75.30
+Goa,"South Goa",598934,450956,75.29
+Chhattisgarh,MAHASAMUND,1763698,1326441,75.21
+Telangana,Nalgonda,1726204,1297265,75.15
+Odisha,Jajpur,1548594,1161596,75.01
+Telangana,Adilabad,1652394,1238318,74.94
+"West Bengal",Darjeeling,1776898,1331004,74.91
+"Andhra Pradesh",Araku,1557153,1165787,74.87
+"Madhya Pradesh",VIDISHA,1946631,1456313,74.81
+"Tamil Nadu",TIRUVANNAMALAI,1536993,1148228,74.71
+"Tamil Nadu",ARAKKONAM,1568140,1170057,74.61
+Odisha,Kandhamal,1340580,999765,74.58
+Karnataka,Dharwad,1834015,1366570,74.51
+Jharkhand,Dumka,1592192,1185151,74.44
+Rajasthan,BANSWARA,2200607,1637022,74.39
+Kerala,Wayanad,1464472,1086459,74.19
+Kerala,Palakkad,1400914,1038946,74.16
+Kerala,Alathur,1340183,993759,74.15
+"West Bengal","Dum dum",1700882,1260841,74.13
+Meghalaya,Shillong,1402892,1038557,74.03
+"Himachal Pradesh",MANDI,1377173,1018685,73.97
+"Madhya Pradesh",UJJAIN,1800347,1329211,73.83
+Chhattisgarh,DURG,2092551,1543861,73.78
+"Tamil Nadu",VELLORE,1534347,1131837,73.77
+Karnataka,Bellary,1884472,1389995,73.76
+"Madhya Pradesh",BALAGHAT,1875760,1382786,73.72
+Karnataka,Chitradurga,1857385,1367995,73.65
+Kerala,Thrissur,1483783,1092574,73.63
+"Madhya Pradesh",BETUL,1897989,1396805,73.59
+"West Bengal",Asansol,1771875,1302426,73.51
+Odisha,Bhadrak,1773928,1303583,73.49
+Kerala,Malappuram,1480714,1087395,73.44
+Odisha,Sundargarh,1579096,1159760,73.44
+"Tamil Nadu",CUDDALORE,1413170,1037351,73.41
+Gujarat,Valsad,1860207,1363008,73.27
+"Madhya Pradesh",RATLAM,2095109,1534198,73.23
+Telangana,Karimnagar,1798168,1314574,73.11
+"Madhya Pradesh",MANDLA,2103244,1536106,73.04
+"Madhya Pradesh",DHAR,1955117,1425647,72.92
+Karnataka,Bagalkot,1810090,1319713,72.91
+Telangana,Mahbubnagar,1683709,1227560,72.91
+Kerala,Chalakudy,1311257,953520,72.72
+"Madhya Pradesh",GUNA,1890695,1374205,72.68
+"Dadra & Nagar Haveli and Daman & Diu","Dadar & Nagar Haveli",283035,205625,72.65
+"Tamil Nadu",NAGAPATTINAM,1345708,973773,72.36
+Telangana,Nizamabad,1705591,1233995,72.35
+Telangana,Mahabubabad,1533858,1109534,72.34
+"Himachal Pradesh",HAMIRPUR,1456099,1052398,72.28
+Maharashtra,"Gadchiroli - Chimur",1618690,1167912,72.15
+"Tamil Nadu",KANCHEEPURAM,1749192,1260679,72.07
+"Andhra Pradesh",Visakhapatnam,1931398,1391130,72.03
+"Jammu and Kashmir",JAMMU,1818657,1309825,72.02
+"West Bengal",Howrah,1769973,1272558,71.90
+Rajasthan,KOTA,2088853,1500959,71.86
+Karnataka,Belgaum,1931746,1386821,71.79
+Maharashtra,Kolhapur,1942725,1394170,71.76
+"Tamil Nadu",KRISHNAGIRI,1627851,1167451,71.72
+"Himachal Pradesh",SHIMLA,1354665,971315,71.70
+"Madhya Pradesh",KHANDWA,2112874,1514990,71.70
+"Tamil Nadu",DINDIGUL,1608624,1150445,71.52
+Odisha,Kendrapara,1795725,1283464,71.47
+Jharkhand,Rajmahal,1705708,1218620,71.44
+"Tamil Nadu",NILGIRIS,1428889,1020085,71.39
+Maharashtra,Hatkanangale,1818396,1297282,71.34
+Odisha,Cuttack,1574979,1123079,71.31
+Karnataka,Koppal,1867016,1329839,71.23
+Ladakh,Ladakh,190576,135662,71.19
+"Tamil Nadu",ERODE,1538960,1094366,71.11
+"Tamil Nadu",TIRUPPUR,1608720,1143624,71.09
+Maharashtra,Beed,2147063,1524570,71.01
+Karnataka,Mysore,2094310,1486191,70.96
+Maharashtra,Nandurbar,1971324,1394993,70.76
+Jharkhand,Khunti,1329423,940247,70.73
+"Tamil Nadu",VIRUDHUNAGAR,1505927,1064918,70.72
+"Tamil Nadu",POLLACHI,1597717,1128822,70.65
+Kerala,Attingal,1401114,986917,70.44
+"Tamil Nadu",MAYILADUTHURAI,1546075,1088164,70.38
+Telangana,Nagarkurnool,1739310,1221686,70.24
+Gujarat,Banaskantha,1963312,1378128,70.19
+"Tamil Nadu",THENI,1630328,1143159,70.12
+Rajasthan,JHALAWAR-BARAN,2030974,1422157,70.02
+Haryana,SIRSA,1941319,1356358,69.87
+Jharkhand,Singhbhum,1449471,1011759,69.80
+Kerala,Ponnani,1471260,1026616,69.78
+Gujarat,"Chhota Udaipur",1822437,1269390,69.65
+Gujarat,Bharuch,1723670,1199601,69.60
+Telangana,Warangal,1825492,1269265,69.53
+Maharashtra,Jalna,1969953,1367572,69.42
+Punjab,Bathinda,1659163,1151720,69.42
+Jharkhand,Godda,2030444,1402941,69.10
+Rajasthan,CHITTORGARH,2170738,1499596,69.08
+Kerala,Kollam,1330873,918260,69.00
+"Dadra & Nagar Haveli and Daman & Diu","Daman & Diu",134201,92448,68.89
+"Tamil Nadu",TIRUVALLUR,2086686,1435130,68.78
+Kerala,Ernakulam,1324757,911035,68.77
+"Tamil Nadu",THANJAVUR,1502056,1031294,68.66
+Telangana,Peddapalle,1597892,1096672,68.63
+"Tamil Nadu",RAMANATHAPURAM,1619761,1111264,68.61
+Karnataka,"Bangalore Rural",2802956,1920679,68.52
+Chhattisgarh,BASTAR,1473810,1008923,68.46
+Jharkhand,Jamshedpur,1871388,1279236,68.36
+"Himachal Pradesh",KANGRA,1524032,1038678,68.15
+"Tamil Nadu",TENKASI,1529130,1040936,68.07
+Chandigarh,Chandigarh,660552,449383,68.03
+"Jammu and Kashmir",UDHAMPUR,1640846,1115491,67.98
+"Tamil Nadu",TIRUCHIRAPPALLI,1554620,1056843,67.98
+Jharkhand,Giridih,1866763,1265546,67.79
+Chhattisgarh,JANJGIR-CHAMPA,2058260,1394953,67.77
+Maharashtra,Chandrapur,1839760,1245125,67.68
+Maharashtra,"Bhandara Gondiya",1830399,1237812,67.63
+Punjab,Firozpur,1674979,1127376,67.31
+Haryana,AMBALA,2003510,1348094,67.29
+"Madhya Pradesh",HOSHANGABAD,1858158,1249972,67.27
+"West Bengal","Kolkata Dakshin",1850115,1244540,67.27
+"Uttar Pradesh",Barabanki,1919282,1290963,67.26
+Kerala,Idukki,1251172,841286,67.24
+Kerala,Thiruvananthapuram,1434657,964351,67.22
+Rajasthan,GANGANAGAR,2103968,1414310,67.22
+Rajasthan,UDAIPUR,2231240,1499074,67.19
+"Tamil Nadu",THOOTHUKKUDI,1461182,981034,67.14
+Jharkhand,Lohardaga,1448225,971662,67.09
+Kerala,Mavelikkara,1339159,898111,67.07
+Haryana,KURUKSHETRA,1799822,1206961,67.06
+Chhattisgarh,RAIPUR,2376030,1592011,67.00
+Maharashtra,Dindori,1857924,1241985,66.85
+Maharashtra,Ahmednagar,1988934,1327130,66.73
+Kerala,Kottayam,1256138,837890,66.70
+Karnataka,Bijapur,1947976,1297073,66.59
+Punjab,Gurdaspur,1627611,1081028,66.42
+"Uttar Pradesh",Saharanpur,1857816,1230347,66.23
+"Tamil Nadu",KANNIYAKUMARI,1566048,1035739,66.14
+Jharkhand,Ranchi,2202528,1452196,65.93
+"Madhya Pradesh",SAGAR,1746640,1151015,65.90
+Gujarat,Anand,1780709,1170984,65.76
+Karnataka,Bidar,1894364,1243057,65.62
+Odisha,Berhampur,1595228,1046688,65.61
+Gujarat,Bardoli,2048788,1343633,65.58
+Haryana,ROHTAK,1913628,1254043,65.53
+Haryana,HISAR,1799539,1175066,65.30
+"Tamil Nadu",COIMBATORE,2106500,1374127,65.23
+Jharkhand,Hazaribagh,1942771,1265455,65.14
+Maharashtra,Wardha,1684292,1096649,65.11
+Haryana,BHIWANI-MAHENDRAGARH,1821764,1184437,65.02
+Karnataka,Raichur,2010441,1304825,64.90
+Chhattisgarh,BILASPUR,2103937,1365126,64.88
+"Uttar Pradesh",Kheri,1871224,1213543,64.85
+"Madhya Pradesh",SHAHDOL,1778158,1152862,64.83
+Rajasthan,JODHPUR,2138241,1385918,64.82
+Odisha,Bhubaneswar,1675019,1083541,64.69
+"Uttar Pradesh",Dhaurahra,1719979,1112068,64.66
+Punjab,Sangrur,1563808,1010706,64.63
+"Tamil Nadu",SIVAGANGA,1635655,1057025,64.62
+"Uttar Pradesh",Amroha,1720677,1111135,64.58
+"Tamil Nadu",TIRUNELVELI,1656265,1069236,64.56
+Maharashtra,Raver,1823827,1173733,64.36
+Jharkhand,Chatra,1692698,1089296,64.35
+Kerala,Pathanamthitta,1433956,921565,64.27
+Maharashtra,Osmanabad,1996484,1282443,64.24
+Rajasthan,CHURU,2222213,1426598,64.20
+Gujarat,Sabarkantha,1980797,1271490,64.19
+"Andaman & Nicobar Islands","Andaman & Nicobar Islands",315745,202597,64.16
+"Madhya Pradesh",BHOPAL,2339411,1499928,64.12
+Maharashtra,Palghar,2148850,1376677,64.07
+Rajasthan,JAIPUR,2288793,1465000,64.01
+Bihar,Katihar,1834512,1172533,63.92
+Uttarakhand,Haridwar,2041472,1304517,63.90
+Maharashtra,Amravati,1838767,1174779,63.89
+"Uttar Pradesh",Jhansi,2162404,1381376,63.88
+Maharashtra,Madha,1996298,1275107,63.87
+Bihar,Supaul,1928887,1231554,63.85
+Haryana,KARNAL,2109702,1346656,63.83
+Maharashtra,Hingoli,1819082,1159744,63.75
+"West Bengal","Kolkata Uttar",1505686,958556,63.66
+Punjab,Patiala,1811580,1152252,63.60
+Haryana,SONIPAT,1777008,1127054,63.42
+Punjab,Faridkot,1599861,1014543,63.41
+"Uttar Pradesh",Pilibhit,1833961,1161235,63.32
+Maharashtra,Aurangabad,2061220,1302783,63.20
+Maharashtra,Satara,1899325,1200184,63.19
+Rajasthan,JALORE,2297692,1451531,63.17
+Bihar,Purnia,1895036,1196238,63.12
+Maharashtra,"Ratnagiri- Sindhudurg",1452664,916994,63.12
+Maharashtra,Shirdi,1680067,1060418,63.12
+Maharashtra,"Yavatmal- Washim",1942461,1225601,63.10
+"NCT OF Delhi","North-East Delhi",2464397,1553679,63.04
+"Uttar Pradesh",Mohanlalganj,2189866,1379358,62.99
+"Uttar Pradesh",Sambhal,1899292,1195706,62.96
+Bihar,Kishanganj,1830197,1151296,62.91
+Maharashtra,Latur,1980409,1243151,62.77
+Uttarakhand,"Nainital-Udhamsingh Nagar",2026438,1271666,62.75
+Odisha,Aska,1623404,1018539,62.74
+Maharashtra,Parbhani,2124497,1331334,62.67
+"Uttar Pradesh",Sitapur,1760367,1102725,62.64
+Bihar,Vaishali,1871877,1172436,62.63
+Punjab,"Fatehgarh Sahib",1557201,974566,62.58
+Jharkhand,Dhanbad,2290354,1431957,62.52
+"Uttar Pradesh",Kairana,1727579,1080035,62.52
+Karnataka,Gulbarga,2098778,1311233,62.48
+Punjab,"Khadoor Sahib",1680035,1049273,62.46
+"Tamil Nadu",MADURAI,1583250,988216,62.42
+Maharashtra,Sangli,1874176,1169320,62.39
+"Madhya Pradesh",GWALIOR,2160206,1345727,62.30
+Gujarat,Vadodara,1950123,1213696,62.24
+"Uttar Pradesh",Moradabad,2062642,1283812,62.24
+Jharkhand,Kodarma,2207845,1373091,62.19
+Maharashtra,Buldhana,1787095,1110224,62.12
+Bihar,Araria,2019757,1252751,62.02
+Haryana,GURGAON,2584982,1603233,62.02
+"Madhya Pradesh",SATNA,1708823,1059670,62.01
+Maharashtra,Akola,1894657,1173782,61.95
+Jharkhand,Palamu,2248082,1392035,61.92
+Punjab,"Anandpur Sahib",1740606,1077450,61.90
+"Madhya Pradesh",INDORE,2527978,1562727,61.82
+Bihar,"Paschim Champaran",1759234,1086798,61.78
+"Uttar Pradesh","Ambedkar Nagar",1913756,1180008,61.66
+Maharashtra,Nanded,1853532,1133958,61.18
+"Uttar Pradesh",Kannauj,1993616,1218971,61.14
+Maharashtra,Ramtek,2050952,1252883,61.09
+"Madhya Pradesh",JABALPUR,1898180,1159005,61.06
+Gujarat,Mahesana,1772048,1079261,60.90
+Maharashtra,Nashik,2033175,1237613,60.87
+Maharashtra,Raigad,1669722,1015216,60.80
+"Uttar Pradesh",Nagina,1647310,1001499,60.80
+Rajasthan,BHILWARA,2148657,1305144,60.74
+"Uttar Pradesh",Hamirpur,1841604,1116908,60.65
+Gujarat,Gandhinagar,2183402,1323545,60.62
+Rajasthan,ALWAR,2075093,1256821,60.57
+"Uttar Pradesh",Chandauli,1850547,1119838,60.51
+"Tamil Nadu",SRIPERUMBUDUR,2382578,1441382,60.50
+Haryana,FARIDABAD,2436637,1473728,60.48
+Gujarat,Rajkot,2112726,1274866,60.34
+Bihar,"Valmiki Nagar",1829052,1103474,60.33
+Maharashtra,Dhule,2025275,1221941,60.33
+"Tamil Nadu","CHENNAI NORTH",1496459,902753,60.33
+"Uttar Pradesh",Maharajganj,2007065,1210504,60.31
+Gujarat,Navsari,2223804,1339344,60.23
+Bihar,Samastipur,1820016,1095866,60.21
+Punjab,Ludhiana,1760756,1059678,60.18
+Rajasthan,AJMER,1999399,1202835,60.16
+"Madhya Pradesh",TIKAMGARH,1827976,1098801,60.11
+Maharashtra,Bhiwandi,2087604,1254778,60.11
+Bihar,"Purvi Champaran",1793440,1074344,59.90
+Punjab,Jalandhar,1655868,989316,59.75
+"Uttar Pradesh",Banda,1749034,1044901,59.74
+Gujarat,Panchmahal,1898234,1132935,59.68
+Gujarat,Dahod,1876247,1119204,59.65
+Bihar,Ujiarpur,1748377,1042749,59.64
+"NCT OF Delhi","East Delhi",2121610,1264411,59.60
+Bihar,Muzaffarpur,1869072,1112933,59.54
+Gujarat,Junagadh,1796532,1069622,59.54
+Maharashtra,Baramati,2374884,1414034,59.54
+"Uttar Pradesh",Etah,1703935,1011620,59.37
+"Jammu and Kashmir",BARAMULLA,1744525,1034722,59.31
+Maharashtra,Solapur,2031921,1205023,59.30
+"Uttar Pradesh",Faizabad,1929399,1141689,59.17
+"Uttar Pradesh",Muzaffarnagar,1823717,1078915,59.16
+Bihar,Patliputra,2080613,1230694,59.15
+Gujarat,Patan,2021772,1195554,59.13
+"Uttar Pradesh",Farrukhabad,1751985,1035044,59.08
+"Madhya Pradesh",MORENA,2015928,1189626,59.01
+"Uttar Pradesh",Meerut,2005669,1183456,59.01
+Bihar,Begusarai,2200435,1296227,58.91
+Rajasthan,RAJSAMAND,2064478,1214423,58.82
+"NCT OF Delhi","West Delhi",2592498,1524751,58.81
+"Uttar Pradesh",Bijnor,1743213,1024843,58.79
+"Uttar Pradesh",Mainpuri,1798051,1056192,58.74
+Gujarat,Kheda,2008281,1179041,58.71
+"NCT OF Delhi","Chandni Chowk",1646467,966352,58.69
+Punjab,Hoshiarpur,1618186,949116,58.65
+Bihar,Hajipur,1972915,1155605,58.57
+Maharashtra,Jalgaon,2000402,1170653,58.52
+"Uttar Pradesh",Firozabad,1896052,1108735,58.48
+Rajasthan,SIKAR,2232334,1304337,58.43
+Bihar,Madhepura,2073608,1209822,58.34
+"Uttar Pradesh",Bareilly,1926167,1120305,58.16
+"Uttar Pradesh","Rae Bareli",1788731,1039951,58.14
+"NCT OF Delhi","North-West Delhi",2569274,1490322,58.01
+"Uttar Pradesh",Akbarpur,1875912,1087989,58.00
+"Uttar Pradesh",Mirzapur,1909448,1105445,57.89
+Gujarat,Jamnagar,1818959,1052099,57.84
+Nagaland,Nagaland,1325383,766573,57.84
+Rajasthan,PALI,2348274,1355574,57.73
+Rajasthan,"JAIPUR RURAL",2194555,1265588,57.67
+"Uttar Pradesh",Hardoi,1911779,1102070,57.65
+Bihar,Khagaria,1843767,1062299,57.62
+Rajasthan,NAGAUR,2155502,1241279,57.59
+"Uttar Pradesh","Kushi Nagar",1876962,1080710,57.58
+Bihar,Sheohar,1834437,1055989,57.56
+"Uttar Pradesh",Aonla,1893622,1090062,57.56
+Bihar,Darbhanga,1782853,1024986,57.49
+"Uttar Pradesh",Baharaich,1839281,1056593,57.45
+Bihar,Sasaram,1914914,1097925,57.34
+"Uttar Pradesh","Fatehpur Sikri",1807314,1034638,57.25
+Maharashtra,"Mumbai North",1812115,1036495,57.20
+Rajasthan,"TONK-SAWAI MADHOPUR",2150616,1228602,57.13
+"Madhya Pradesh",KHAJURAHO,1998536,1141404,57.11
+"Uttar Pradesh",Fatehpur,1942597,1109359,57.11
+Mizoram,MIZORAM,861327,491828,57.10
+Telangana,Chevella,2939057,1676124,57.03
+"Uttar Pradesh",Basti,1904843,1084777,56.95
+"Uttar Pradesh",Aligarh,2002868,1139422,56.89
+"Uttar Pradesh",Robertsganj,1780728,1011592,56.81
+Bihar,Saran,1800790,1022613,56.79
+Maharashtra,"Mumbai North East",1637292,927267,56.63
+"Madhya Pradesh",SIDHI,2030095,1148762,56.59
+"Uttar Pradesh",Varanasi,1999861,1131818,56.59
+"Madhya Pradesh",DAMOH,1926000,1089696,56.58
+"Uttar Pradesh",Bulandshahr,1867981,1056357,56.55
+"NCT OF Delhi","South Delhi",2293698,1296306,56.52
+Rajasthan,DAUSA,1903520,1074532,56.45
+Gujarat,Kachchh,1943633,1096006,56.39
+"Uttar Pradesh",Etawah,1834489,1034154,56.37
+"Uttar Pradesh",Azamgarh,1871946,1055114,56.36
+Bihar,Sitamarhi,1950028,1096960,56.25
+"Uttar Pradesh",Jalaun,2010583,1129208,56.16
+"Uttar Pradesh",Baghpat,1665208,934744,56.13
+Gujarat,"Ahmedabad West",1727645,967803,56.02
+Punjab,Amritsar,1617542,905825,56.00
+"Uttar Pradesh",Misrikh,1879798,1052758,56.00
+"Uttar Pradesh",Rampur,1733243,968791,55.89
+"Uttar Pradesh",Jaunpur,1979004,1104876,55.83
+"Uttar Pradesh",Kaiserganj,1906032,1062305,55.73
+"Uttar Pradesh",Sultanpur,1855602,1034131,55.73
+Gujarat,Surendranagar,2035001,1133390,55.69
+"Uttar Pradesh",Hathras,1946138,1083446,55.67
+"Uttar Pradesh",Deoria,1877227,1043740,55.60
+"Uttar Pradesh",Unnao,2344843,1303551,55.59
+Bihar,Buxar,1934352,1074086,55.53
+"NCT OF Delhi","New Delhi",1526694,847764,55.53
+Bihar,Munger,2051829,1139184,55.52
+"Jammu and Kashmir",ANANTNAG-RAJOURI,1849517,1026420,55.50
+Gujarat,"Ahmedabad East",2040263,1130756,55.42
+"Uttar Pradesh",Ghazipur,2088636,1154838,55.29
+Bihar,Jahanabad,1678716,927696,55.26
+Maharashtra,"Mumbai North West",1735295,955050,55.04
+"Uttar Pradesh",Ghosi,2090637,1150742,55.04
+"Uttar Pradesh",Gorakhpur,2101746,1154974,54.95
+"Madhya Pradesh",BHIND,1913389,1050881,54.92
+Maharashtra,Maval,2585776,1420227,54.92
+Gujarat,Bhavnagar,1918394,1051181,54.79
+Bihar,Karakat,1888005,1033379,54.73
+Karnataka,"Bangalore North",3215291,1756885,54.64
+"Uttar Pradesh",Machhlishahr,1943763,1062071,54.64
+Rajasthan,BIKANER,2050748,1119372,54.58
+Bihar,Banka,1859967,1014931,54.57
+Bihar,Jhanjharpur,2005278,1094117,54.56
+"Uttar Pradesh",Lalganj,1841110,1004152,54.54
+"Uttar Pradesh",Amethi,1798715,980883,54.53
+Uttarakhand,"Tehri Garhwal",1590526,866774,54.50
+Maharashtra,Nagpur,2224282,1212085,54.49
+"Uttar Pradesh",Badaun,2010304,1093550,54.40
+"Tamil Nadu","CHENNAI SOUTH",2023381,1100005,54.36
+"Uttar Pradesh",Agra,2075821,1125376,54.21
+Maharashtra,Shirur,2541750,1377691,54.20
+"Tamil Nadu","CHENNAI CENTRAL",1350334,731710,54.19
+Karnataka,"Bangalore central",2434254,1318346,54.16
+Maharashtra,"Mumbai South Central",1474660,794872,53.90
+"Uttar Pradesh","Gautam Buddha Nagar",2681482,1440060,53.70
+Rajasthan,JHUNJHUNU,2097732,1125116,53.63
+Bihar,Bhagalpur,1988207,1065031,53.57
+Maharashtra,Pune,2062172,1104769,53.57
+"Uttar Pradesh",Shahjahanpur,2333143,1248747,53.52
+Rajasthan,BHARATPUR,2124971,1136014,53.46
+Karnataka,"Bangalore South",2341895,1250052,53.38
+"Uttar Pradesh",Kanpur,1664794,887948,53.34
+"Uttar Pradesh",Bhadohi,2039941,1085742,53.22
+Uttarakhand,Garhwal,1404233,746210,53.14
+Bihar,Madhubani,1936759,1028128,53.08
+Bihar,Gaya,1821330,964870,52.98
+"Uttar Pradesh",Shrawasti,1980743,1046633,52.84
+"Uttar Pradesh",Kaushambi,1912536,1010109,52.82
+"Uttar Pradesh","Sant Kabir Nagar",2076050,1092192,52.61
+Gujarat,Porbandar,1769594,930356,52.57
+Bihar,Gopalganj,2027054,1064581,52.52
+Bihar,Siwan,1901956,998204,52.48
+"Uttar Pradesh",Lucknow,2173953,1140222,52.45
+Bihar,Maharajganj,1942449,1015313,52.27
+Maharashtra,Thane,2508072,1311056,52.27
+Maharashtra,"Mumbai North Central",1744297,910742,52.21
+"Uttar Pradesh",Domariyaganj,1962205,1022585,52.11
+"Uttar Pradesh",Ballia,1936995,1007726,52.03
+"Uttar Pradesh",Allahabad,1828159,948256,51.87
+"Uttar Pradesh",Bansgaon,1825711,945860,51.81
+"Uttar Pradesh",Gonda,1843873,953302,51.70
+"Uttar Pradesh",Pratapgarh,1836748,947386,51.58
+"Uttar Pradesh",Salempur,1784412,917622,51.42
+Telangana,Malkajgiri,3780453,1938462,51.28
+Bihar,Jamui,1910619,979337,51.26
+Gujarat,Amreli,1733367,877094,50.60
+Bihar,Aurangabad,1875809,946044,50.43
+Maharashtra,"Mumbai South",1536443,773328,50.33
+Maharashtra,Kalyan,2082800,1047247,50.28
+Bihar,Arrah,2183625,1097080,50.24
+Rajasthan,KARAULI-DHOLPUR,1980182,990998,50.05
+Bihar,Nalanda,2293994,1144956,49.91
+"Uttar Pradesh",Ghaziabad,2948720,1470740,49.88
+"Madhya Pradesh",REWA,1859439,920062,49.48
+Telangana,Secunderabad,2120550,1048604,49.45
+"Uttar Pradesh",Mathura,1939130,957463,49.38
+Uttarakhand,Almora,1368432,675014,49.33
+"Uttar Pradesh",Phulpur,2071536,1015032,49.00
+Telangana,Hyderabad,2217305,1081878,48.79
+Bihar,"Patna Sahib",2295527,1075992,46.87
+Bihar,Nawada,2010286,871838,43.37
+"Jammu and Kashmir",SRINAGAR,1748803,676408,38.68
